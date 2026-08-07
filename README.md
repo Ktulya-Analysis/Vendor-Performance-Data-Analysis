@@ -1,7 +1,7 @@
 # Vendor Performance Analysis
 
 ## Overview
-data analysis project using Python, SQL and Tableau to evaluate vendor performance.
+Data analysis project using Python, SQL and Tableau to evaluate vendor performance.
 
 ## Objectives
 - Identify top-performing vendors  
